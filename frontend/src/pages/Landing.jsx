@@ -41,7 +41,12 @@ const MODULES = [
     desc: 'Master decision making with if/else, iterate with loops, and deeply understand Numbers and Strings.', 
     tags: ['if/else', 'loops', 'strings'] 
   },
-  { id: 5, title: 'DOM Manipulation', desc: 'Bring pages to life. Select, create, and modify HTML.', tags: ['querySelector', 'events'] },
+  {
+  id: 5,
+  title: 'Arrays, Objects, Functions',
+  desc: 'Learn how to store data, organize information using objects, and create reusable logic with functions in JavaScript.',
+  tags: ['arrays', 'objects', 'functions']
+},
   { id: 6, title: 'Async JavaScript', desc: 'Callbacks, Promises, and async/await. Fetch data from APIs.', tags: ['async/await', 'fetch', 'promises'] },
 ];
 
